@@ -1,0 +1,20 @@
+{
+  "name": "redlock_py",
+  "package": "redlock-py",
+  "version": "1.0.0",
+  "title": "مكتبة redlock_py — مكتبة redlock للغة APL للغة APL",
+  "description": "مكتبة redlock للغة APL. كلمات عربية للغة APL تلف حزمة redlock.",
+  "entry": "redlock_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "redlock-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "redlock_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-redlock_py"
+}
