@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة redlock_py للغة APL
 
 مكتبة redlock للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `redlock`.
